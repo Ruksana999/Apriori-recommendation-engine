@@ -1,0 +1,4 @@
+pandas>=1.5.0
+mlxtend>=0.21.0
+flask>=2.3.0
+matplotlib>=3.7.0
